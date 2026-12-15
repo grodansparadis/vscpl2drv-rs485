@@ -31,9 +31,9 @@
 */
 #define VSCPL2DRV_RS485_MAJOR_VERSION 2026
 #define VSCPL2DRV_RS485_MINOR_VERSION 12
-#define VSCPL2DRV_RS485_PATCH_VERSION 4
+#define VSCPL2DRV_RS485_PATCH_VERSION 5
 
-#define VSCPL2DRV_RS485_DISPLAY_VERSION "2026.12.4"
+#define VSCPL2DRV_RS485_DISPLAY_VERSION "2026.12.5"
 
 #define VSCPL2DRV_RS485_COPYRIGHT                                           \
   "Copyright (C) 2000-2026 Ake Hedman and contributors, the VSCP project, "    \
