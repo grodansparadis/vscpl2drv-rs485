@@ -99,3 +99,10 @@ For macOS prerequisites, Windows setup and build options, see
 ## License
 
 The driver code is released under the [MIT license](./LICENSE). The documentation is licensed under Creative Commons BY 4.0.
+
+## Manual as PDF
+
+The whole manual is available as a PDF:
+[vscpl2drv-rs485.pdf](https://github.com/grodansparadis/vscpl2drv-rs485/releases/download/docs-latest/vscpl2drv-rs485.pdf) (latest, made from the docs on master).
+Every release includes the PDF manual of its own version, made by the
+**PDF manual** workflow; see [docs/tools/README.md](docs/tools/README.md).

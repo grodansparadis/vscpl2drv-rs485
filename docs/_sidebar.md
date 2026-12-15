@@ -12,3 +12,5 @@
   * [FAQ](faq.md)
   * [Useful links](links.md)
   * [Document History](history.md)
+* [Whole manual (print)](print.md)
+* [Manual as PDF](https://github.com/grodansparadis/vscpl2drv-rs485/releases/download/docs-latest/vscpl2drv-rs485.pdf)
