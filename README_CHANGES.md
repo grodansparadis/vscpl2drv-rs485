@@ -8,6 +8,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 ## Unreleased
 
 - Docs: install with apt from the VSCP apt repository, https://apt.vscp.org
+- Replaced the external README logo with a locally included, attributed VSCP logo.
 - First version: VSCP Level II driver that is the master of a "VSCP Level I over RS-485/RS-422" segment (VSCP specification), made from vscpl2drv-template (3a77fc0)
 - Polling of the nodes, NO_EVENTS, start-up scan and discovery spread over the polling rounds, lost nodes after missed polls; events from the nodes become Level II events with the driver GUID and the node address as the last byte (priority normal, hard coded nickname)
 - Events from the daemon: Level I classes to every active node or to the node a protocol event names; Level I events in Level II form (class 512-1023) to the node in their destination GUID when it is behind this driver; Level II only events are not sent
