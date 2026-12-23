@@ -16,3 +16,6 @@ tagged, rename **Unreleased** to the version and date, and start a new
 - JSON configuration: device, baudrate, addresses, poll-timeout, discovery-rounds, miss-limit, nine-bit, fixed-length, crc, broadcast, kernel-rs485, rts-direction
 - Test that loads the driver like the VSCP daemon and runs it against simulated nodes on a pseudo terminal
 - Fixed from the template: after an instance was closed (also after a failed open) the next VSCPOpen in the same process crashed, because close() shut spdlog down; a second instance threw when it registered its logger; VSCPWrite leaked the event copy when the send queue was full
+- Fix: a log file that cannot be opened no longer stops the driver: it is reported, and the driver logs without it. The log file is only opened when file logging is enabled.
+- Fix: debug and trace messages reach the log when its level asks for them (the logger itself held them back at info).
+
