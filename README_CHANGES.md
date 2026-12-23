@@ -7,6 +7,8 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+## v2026.12.8 - 2026-12-23
+
 - Docs: install with apt from the VSCP apt repository, https://apt.vscp.org
 - Replaced the external README logo with a locally included, attributed VSCP logo.
 - First version: VSCP Level II driver that is the master of a "VSCP Level I over RS-485/RS-422" segment (VSCP specification), made from vscpl2drv-template (3a77fc0)
