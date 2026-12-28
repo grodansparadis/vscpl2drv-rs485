@@ -8,6 +8,8 @@
 
 <img src="./logo.png" width="100">
 
+**Documentation:** <https://grodansparadis.github.io/vscpl2drv-rs485/>
+
   * **Available for**: Linux (Including Raspberry Pi 32/64-bit), Windows, MacOS
   * **Driver Linux**: libvscpl2drv-rs485.so
   * **Driver Windows**: vscpl2drv-rs485.dll
