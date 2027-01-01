@@ -10,7 +10,7 @@
 //
 // This file is part of the VSCP (https://www.vscp.org)
 // SPDX-License-Identifier: MIT
-// Copyright (C) 2000-2026 Ake Hedman, the VSCP Project <info@vscp.org>
+// Copyright (C) 2000-2027 Ake Hedman, the VSCP Project <info@vscp.org>
 //
 
 #include <dlfcn.h>
